@@ -1,5 +1,7 @@
 # claude-code-ccswitch-setup
 
+> **用 CCSwitch 直连模式的，先看 [FINDINGS-2026-11-direct-mode.md](FINDINGS-2026-11-direct-mode.md)。** 本仓库其余内容是按聚合模式写的，直连下照着做，worker 会返回 503。那篇还写了 auto mode 权限分类器为什么会降级到主模型、为什么会超时，以及怎么修。
+
 把一台电脑上配好的 **Claude Code + CCSwitch** 环境，复刻到另一台电脑上（典型情况是 Mac → Windows），两台共用同一套全局规则和子代理。
 
 做成了一个 Claude Code **skill**：装好后，在新电脑的 Claude Code 里让它按步骤自己执行。遇到需要你决定或者需要你在界面里操作的地方，它会停下来问你。
